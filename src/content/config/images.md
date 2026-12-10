@@ -24,7 +24,7 @@ YYYY-MM-DD_tag_short-description_01.jpg
 Landscape 3:2 or 16:9 for galleries and heroes, 1:1 for portraits. JPEG quality 90,
 longest edge at least 2000 px.
 
-## Slots (92 total)
+## Slots (116 total)
 
 Status `placeholder` means a generated stand-in is in place and the real photo is still missing.
 
@@ -135,6 +135,9 @@ Aspect **3:2** · minimum **1600×1067** · Gallery photo.
 | `2025-05-17_match-gear-line_internal-match_01.jpg` | placeholder | `2025-05-21-internal-match-17-may.en.md`, `2025-05-21-internal-match-17-may.hy.md` |
 | `2025-05-17_match-gear-line_internal-match_02.jpg` | placeholder | `2025-05-21-internal-match-17-may.en.md`, `2025-05-21-internal-match-17-may.hy.md` |
 | `2025-05-17_match-gear-line_internal-match_03.jpg` | placeholder | `2025-05-21-internal-match-17-may.en.md`, `2025-05-21-internal-match-17-may.hy.md` |
+| `2026-11-28_match-gear-line_open-match-2026_01.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-gear-line_open-match-2026_02.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-gear-line_open-match-2026_03.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
 
 ### `/img/match/podium/`
 
@@ -144,6 +147,11 @@ Aspect **3:2** · minimum **1600×1067** · Gallery photo.
 | --- | --- | --- |
 | `2025-05-17_match-podium_internal-match_01.jpg` | placeholder | `2025-05-21-internal-match-17-may.en.md`, `2025-05-21-internal-match-17-may.hy.md` |
 | `2025-05-17_match-podium_internal-match_02.jpg` | placeholder | `2025-05-21-internal-match-17-may.en.md`, `2025-05-21-internal-match-17-may.hy.md` |
+| `2026-11-28_match-podium_open-match-2026_01.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-podium_open-match-2026_02.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-podium_open-match-2026_03.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-podium_open-match-2026_04.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-podium_open-match-2026_05.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
 
 ### `/img/match/prone-positional/`
 
@@ -154,6 +162,8 @@ Aspect **3:2** · minimum **1600×1067** · Gallery photo.
 | `2025-05-17_match-prone-positional_internal-match_01.jpg` | placeholder | `2025-05-21-internal-match-17-may.en.md`, `2025-05-21-internal-match-17-may.hy.md` |
 | `2025-05-17_match-prone-positional_internal-match_02.jpg` | placeholder | `2025-05-21-internal-match-17-may.en.md`, `2025-05-21-internal-match-17-may.hy.md` |
 | `2025-05-17_match-prone-positional_internal-match_03.jpg` | placeholder | `2025-05-21-internal-match-17-may.en.md`, `2025-05-21-internal-match-17-may.hy.md` |
+| `2026-11-28_match-prone-positional_open-match-2026_01.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-prone-positional_open-match-2026_02.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
 
 ### `/img/match/stage-firing/`
 
@@ -168,6 +178,13 @@ Aspect **3:2** · minimum **1600×1067** · Gallery photo.
 | `2025-08-16_match-stage-firing_vanadzor-dmr_04.jpg` | placeholder | `2025-08-18-vanadzor-dmr-match.en.md`, `2025-08-18-vanadzor-dmr-match.hy.md` |
 | `2025-08-16_match-stage-firing_vanadzor-dmr_05.jpg` | placeholder | `2025-08-18-vanadzor-dmr-match.en.md`, `2025-08-18-vanadzor-dmr-match.hy.md` |
 | `2025-08-16_match-stage-firing_vanadzor-dmr_06.jpg` | placeholder | `2025-08-18-vanadzor-dmr-match.en.md`, `2025-08-18-vanadzor-dmr-match.hy.md` |
+| `2026-11-28_match-stage-firing_open-match-2026_01.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-stage-firing_open-match-2026_02.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-stage-firing_open-match-2026_03.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-stage-firing_open-match-2026_04.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-stage-firing_open-match-2026_05.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-stage-firing_open-match-2026_06.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-stage-firing_open-match-2026_07.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
 
 ### `/img/match/targets/`
 
@@ -188,6 +205,12 @@ Aspect **3:2** · minimum **1600×1067** · Gallery photo.
 | `2025-05-17_match-timers-and-scoring_internal-match_03.jpg` | placeholder | `2025-05-21-internal-match-17-may.en.md`, `2025-05-21-internal-match-17-may.hy.md` |
 | `2025-08-16_match-timers-and-scoring_vanadzor-dmr_01.jpg` | placeholder | `2025-08-18-vanadzor-dmr-match.en.md`, `2025-08-18-vanadzor-dmr-match.hy.md` |
 | `2025-08-16_match-timers-and-scoring_vanadzor-dmr_02.jpg` | placeholder | `2025-08-18-vanadzor-dmr-match.en.md`, `2025-08-18-vanadzor-dmr-match.hy.md` |
+| `2026-11-28_match-timers-and-scoring_open-match-2026_01.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-timers-and-scoring_open-match-2026_02.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-timers-and-scoring_open-match-2026_03.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-timers-and-scoring_open-match-2026_04.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-timers-and-scoring_open-match-2026_05.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
+| `2026-11-28_match-timers-and-scoring_open-match-2026_06.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
 
 ### `/img/posts/`
 
@@ -212,6 +235,7 @@ Aspect **16:9** · minimum **1920×1080** · Blog cover.
 | `2026-09-18-no-limits-episode.jpg` | placeholder | `2026-09-18-no-limits-episode.en.md`, `2026-09-18-no-limits-episode.hy.md` |
 | `2026-09-30-sniper-match-november.jpg` | placeholder | `2026-09-30-sniper-match-november.en.md`, `2026-09-30-sniper-match-november.hy.md` |
 | `2026-11-02-arordi-partnership.jpg` | placeholder | `2026-11-02-arordi-partnership.en.md`, `2026-11-02-arordi-partnership.hy.md` |
+| `2026-12-10-open-match-2026.jpg` | placeholder | `2026-12-10-open-match-2026.en.md`, `2026-12-10-open-match-2026.hy.md` |
 
 ### `/img/rimfire/matches/`
 
