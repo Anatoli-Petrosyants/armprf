@@ -1,8 +1,8 @@
 ---
 name: "Ara Hovhannisyan"
 slug: "ara-hovhannisyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/ara-hovhannisyan.jpg"
-photoAlt: "Ara Hovhannisyan, ARMPRF-ի հրաձիգ, դիմանկար"
+photoAlt: "Ara Hovhannisyan, ArmPRF-ի հրաձիգ, դիմանկար"
 memberSince: 2024
 ---

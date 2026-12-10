@@ -1,8 +1,8 @@
 ---
 name: "Mishel Davudyan"
 slug: "mishel-davudyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/mishel-davudyan.jpg"
-photoAlt: "Mishel Davudyan, ARMPRF shooter, portrait"
+photoAlt: "Mishel Davudyan, ArmPRF shooter, portrait"
 memberSince: 2024
 ---

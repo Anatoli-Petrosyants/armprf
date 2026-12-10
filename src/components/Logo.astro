@@ -1,7 +1,7 @@
 ---
 // The federation wordmark, inlined so it inherits the theme: the lettering that
 // is white on dark follows currentColor, while the three brand colours in the
-// ARMPRF monogram stay fixed in both themes.
+// ArmPRF monogram stay fixed in both themes.
 import full from '@/assets/img/brand/logo/armprf-logo-themed.svg?raw';
 import compact from '@/assets/img/brand/logo/armprf-wordmark-themed.svg?raw';
 
@@ -11,7 +11,7 @@ interface Props {
   variant?: 'full' | 'compact';
   label?: string;
 }
-const { class: className = '', variant = 'full', label = 'ARMPRF' } = Astro.props;
+const { class: className = '', variant = 'full', label = 'ArmPRF' } = Astro.props;
 const markup = variant === 'full' ? full : compact;
 ---
 <span class={`armprf-logo inline-block ${className}`} role="img" aria-label={label}>

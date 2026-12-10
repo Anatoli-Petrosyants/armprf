@@ -1,8 +1,8 @@
 ---
 name: "Arevik Mkrtchyan"
 slug: "arevik-mkrtchyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/arevik-mkrtchyan.jpg"
-photoAlt: "Arevik Mkrtchyan, ARMPRF shooter, portrait"
+photoAlt: "Arevik Mkrtchyan, ArmPRF shooter, portrait"
 memberSince: 2024
 ---

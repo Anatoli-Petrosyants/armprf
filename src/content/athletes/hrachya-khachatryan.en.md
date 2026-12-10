@@ -1,8 +1,8 @@
 ---
 name: "Hrachya Khachatryan"
 slug: "hrachya-khachatryan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/hrachya-khachatryan.jpg"
-photoAlt: "Hrachya Khachatryan, ARMPRF shooter, portrait"
+photoAlt: "Hrachya Khachatryan, ArmPRF shooter, portrait"
 memberSince: 2024
 ---

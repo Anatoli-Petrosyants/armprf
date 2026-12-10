@@ -48,7 +48,7 @@ title: "Gyumri Round 2: the wind took the points"
 excerpt: "One or two sentences. This shows on the cards and in Google results."
 date: 2026-05-19
 tags: ["match-report"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2026-05-19-gyumri-report.jpg"
 coverAlt: "A shooter on a positional stage, wind flags behind"
 gallery:
@@ -82,7 +82,7 @@ paste it below, edit the numbers:
 ```json
 {
   "name": "Armen Hakobyan",
-  "club": "ARMPRF",
+  "club": "ArmPRF",
   "division": "Open",
   "date": "2026-05-17",
   "rifle": "Tikka T3x TAC A1",
@@ -98,7 +98,7 @@ Things worth knowing:
 - **Never write a rank.** Position is calculated from the scores every time the site
   builds. Equal scores share a rank and the next rank is skipped: 1, 2, 2, 4.
 - `club` is recorded on every row but only shown once more than one club exists. While
-  everyone is ARMPRF the column and its filter stay hidden — add a second club and both
+  everyone is ArmPRF the column and its filter stay hidden — add a second club and both
   come back on their own.
 - `name` should match the athlete's name in `src/content/athletes/`. If it does not, the
   result still shows, but the build prints a warning and the name will not link to a
@@ -165,9 +165,9 @@ year they joined. Two files in `src/content/athletes/`, named after the slug:
 ---
 name: "Armen Hakobyan"
 slug: "armen-hakobyan"      # same in both language files
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/armen-hakobyan.jpg"
-photoAlt: "Armen Hakobyan, ARMPRF shooter, portrait"
+photoAlt: "Armen Hakobyan, ArmPRF shooter, portrait"
 memberSince: 2023
 hometown: "Yerevan"
 ---

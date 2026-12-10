@@ -1,8 +1,8 @@
 ---
 name: "David Baghdasaryan"
 slug: "david-baghdasaryan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/david-baghdasaryan.jpg"
-photoAlt: "David Baghdasaryan, ARMPRF shooter, portrait"
+photoAlt: "David Baghdasaryan, ArmPRF shooter, portrait"
 memberSince: 2024
 ---

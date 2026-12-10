@@ -3,7 +3,7 @@ title: "National Sniper Competition 2025: Armen Babayan takes second"
 excerpt: "Members of the federation finished among the top places at the 2025 national sniper competition. Armen Babayan took second."
 date: 2025-10-28
 tags: ["match-report", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2025-10-28-national-sniper-competition.jpg"
 coverAlt: "Armen Babayan behind a Victrix rifle during a positional stage"
 gallery:

@@ -1,11 +1,11 @@
 ---
 title: "Precision shooters' match, 28–29 November: registration is open"
-excerpt: "ARMPRF is organising a two-day match for precision shooters on 28–29 November 2026. The match takes place at Azatazen's Yerevan range. Registration is open now, and the match rules are published."
+excerpt: "ArmPRF is organising a two-day match for precision shooters on 28–29 November 2026. The match takes place at Azatazen's Yerevan range. Registration is open now, and the match rules are published."
 date: 2026-09-30
 tags: ["announcement"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2026-09-30-sniper-match-november.jpg"
-coverAlt: "A collage of ARMPRF matches: a shooter aiming off a post, a shooter on a barricade, a shooter leaning over barrels, and range officers at their spotting scopes"
+coverAlt: "A collage of ArmPRF matches: a shooter aiming off a post, a shooter on a barricade, a shooter leaning over barrels, and range officers at their spotting scopes"
 featured: true
 ---
 

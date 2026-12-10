@@ -1,8 +1,8 @@
 ---
 name: "Artur Shatvoryan"
 slug: "artur-shatvoryan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/artur-shatvoryan.jpg"
-photoAlt: "Artur Shatvoryan, ARMPRF-ի հրաձիգ, դիմանկար"
+photoAlt: "Artur Shatvoryan, ArmPRF-ի հրաձիգ, դիմանկար"
 memberSince: 2024
 ---

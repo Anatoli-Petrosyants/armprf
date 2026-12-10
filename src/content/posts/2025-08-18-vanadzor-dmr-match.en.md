@@ -3,7 +3,7 @@ title: "DMR match in Vanadzor, shot with self-loading rifles"
 excerpt: "The federation's match for the SVD and similar self-loading rifles, at Azatazen's Vanadzor range. Experienced shooters and newcomers both took part."
 date: 2025-08-18
 tags: ["match-report", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2025-08-18-vanadzor-dmr-match.jpg"
 coverAlt: "A shooter firing an SVD off a barrel rest, the case still in the air"
 gallery:
@@ -18,7 +18,7 @@ gallery:
   - src: "/img/match/timers-and-scoring/2025-08-16_match-timers-and-scoring_vanadzor-dmr_01.jpg"
     alt: "The range officer running the timer beside a shooter on a stage"
   - src: "/img/match/stage-firing/2025-08-16_match-stage-firing_vanadzor-dmr_05.jpg"
-    alt: "A shooter in an ARMPRF shirt taking position on the hillside"
+    alt: "A shooter in an ArmPRF shirt taking position on the hillside"
   - src: "/img/match/timers-and-scoring/2025-08-16_match-timers-and-scoring_vanadzor-dmr_02.jpg"
     alt: "An official behind a spotting scope, recording impacts"
   - src: "/img/match/stage-firing/2025-08-16_match-stage-firing_vanadzor-dmr_06.jpg"

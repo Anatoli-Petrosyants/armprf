@@ -3,7 +3,7 @@ title: "Our first go at the Hunter challenge"
 excerpt: "For the first time, we take on the 500 meter Hunter challenge: one cold bore shot at a 5 inch target. The video is on YouTube."
 date: 2026-09-06
 tags: ["training", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2026-09-06-ethical-hunter-first-attempt.jpg"
 videoUrl: "https://www.youtube.com/watch?v=yoRvup8zYLE"
 coverAlt: "A frame from the video: a shooter in a bright green hoodie on the range, his rifle over his shoulder"

@@ -75,7 +75,7 @@ if open_list:
 
 page = f"""<!doctype html>
 <html lang="hy"><head><meta charset="utf-8">
-<title>ARMPRF կանոնադրություն</title>
+<title>ArmPRF կանոնադրություն</title>
 <style>
 {fonts}
 @page {{ size: A4; margin: 22mm 20mm; }}

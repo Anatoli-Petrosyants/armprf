@@ -1,6 +1,6 @@
 ---
 name: "Karen Hambardzumyan"
 slug: "karen-hambardzumyan"
-club: "ARMPRF"
+club: "ArmPRF"
 memberSince: 2026
 ---

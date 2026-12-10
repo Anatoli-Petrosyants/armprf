@@ -1,8 +1,8 @@
 ---
 name: "Arman Gabrielyan"
 slug: "arman-gabrielyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/arman-gabrielyan.jpg"
-photoAlt: "Arman Gabrielyan, ARMPRF-ի հրաձիգ, դիմանկար"
+photoAlt: "Arman Gabrielyan, ArmPRF-ի հրաձիգ, դիմանկար"
 memberSince: 2024
 ---

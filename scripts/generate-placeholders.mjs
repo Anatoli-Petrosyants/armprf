@@ -68,7 +68,7 @@ function plateSvg(w, h, label) {
 </svg>`;
 }
 
-const LOGO_MARK = (fg, ring) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="ARMPRF">
+const LOGO_MARK = (fg, ring) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="ArmPRF">
   <g fill="none" stroke="${ring}" stroke-width="14">
     <circle cx="256" cy="256" r="196"/>
     <circle cx="256" cy="256" r="118"/>

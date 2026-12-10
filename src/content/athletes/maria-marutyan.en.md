@@ -1,8 +1,8 @@
 ---
 name: "Maria Marutyan"
 slug: "maria-marutyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/maria-marutyan.jpg"
-photoAlt: "Maria Marutyan, ARMPRF shooter, portrait"
+photoAlt: "Maria Marutyan, ArmPRF shooter, portrait"
 memberSince: 2024
 ---

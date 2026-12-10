@@ -3,7 +3,7 @@ title: "Artyom presents his rifle"
 excerpt: "The federation's executive director walks through his rifle. The video is on YouTube."
 date: 2025-05-01
 tags: ["gear", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2025-05-01-artyom-presents-his-rifle.jpg"
 coverAlt: "A frame from the video: Artyom, the federation's executive director, with his rifle"
 ---

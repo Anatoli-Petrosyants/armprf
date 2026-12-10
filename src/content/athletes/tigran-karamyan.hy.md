@@ -1,8 +1,8 @@
 ---
 name: "Տիգրան Քարամյան"
 slug: "tigran-karamyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/tigran-karamyan.jpg"
-photoAlt: "Տիգրան Քարամյան, ARMPRF-ի հրաձիգ, դիմանկար"
+photoAlt: "Տիգրան Քարամյան, ArmPRF-ի հրաձիգ, դիմանկար"
 memberSince: 2026
 ---

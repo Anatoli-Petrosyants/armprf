@@ -1,8 +1,8 @@
 ---
 name: "Edgar Sargsyan"
 slug: "edgar-sargsyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/edgar-sargsyan.jpg"
-photoAlt: "Edgar Sargsyan, ARMPRF shooter, portrait"
+photoAlt: "Edgar Sargsyan, ArmPRF shooter, portrait"
 memberSince: 2024
 ---

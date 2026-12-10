@@ -3,7 +3,7 @@ title: "The ArmPRF annual meeting"
 excerpt: "The meeting settled the federation's next steps and worked through the questions around membership."
 date: 2026-06-28
 tags: ["announcement", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2026-06-28-annual-meeting.jpg"
 coverAlt: "Federation members during the meeting, under the shelter at the range"
 gallery:

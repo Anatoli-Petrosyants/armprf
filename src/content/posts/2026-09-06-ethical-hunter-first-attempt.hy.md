@@ -3,7 +3,7 @@ title: "Առաջին անգամ՝ որսորդի մարտահրավերը"
 excerpt: "Առաջին անգամ փորձում ենք 500 մետր որսորդի մարտահրավերը՝ մեկ կրակոց սառը փողից 5 դյույմանոց թիրախի վրա։ Տեսանյութը՝ YouTube-ում։"
 date: 2026-09-06
 tags: ["training", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2026-09-06-ethical-hunter-first-attempt.jpg"
 videoUrl: "https://www.youtube.com/watch?v=yoRvup8zYLE"
 coverAlt: "Կադր տեսանյութից՝ հրաձիգը վառ կանաչ գլխանոցով, հրացանը ուսին, հրաձգարանում"

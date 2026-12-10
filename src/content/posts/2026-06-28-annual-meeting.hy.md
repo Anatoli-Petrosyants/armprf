@@ -3,7 +3,7 @@ title: "ArmPRF-ի տարեկան ժողովը"
 excerpt: "Ժողովում որոշվեցին մոտակա անելիքները և քննարկվեցին անդամագրության հետ կապված հարցերը։"
 date: 2026-06-28
 tags: ["announcement", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2026-06-28-annual-meeting.jpg"
 coverAlt: "Ֆեդերացիայի անդամները ժողովի ընթացքում՝ հրաձգարանի ծածկի տակ"
 gallery:

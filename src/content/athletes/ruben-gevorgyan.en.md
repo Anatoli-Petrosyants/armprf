@@ -1,8 +1,8 @@
 ---
 name: "Ruben Gevorgyan"
 slug: "ruben-gevorgyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/ruben-gevorgyan.jpg"
-photoAlt: "Ruben Gevorgyan, ARMPRF shooter, portrait"
+photoAlt: "Ruben Gevorgyan, ArmPRF shooter, portrait"
 memberSince: 2024
 ---

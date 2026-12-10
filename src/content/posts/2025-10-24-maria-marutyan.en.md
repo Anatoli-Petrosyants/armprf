@@ -3,7 +3,7 @@ title: "Maria Marutyan, a prize winner at the 2025 national competition"
 excerpt: "Three years of shooting, a six month course at Azatazen and a Sabatti ST-18. Maria's advice is one line: train constantly."
 date: 2025-10-24
 tags: ["match-report", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2025-10-24-maria-marutyan.jpg"
 coverAlt: "Maria Marutyan shooting a Sabatti ST-18 off a wooden post"
 gallery:

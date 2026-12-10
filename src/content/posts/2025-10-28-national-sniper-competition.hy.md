@@ -3,7 +3,7 @@ title: "Դիպուկահարների համազգային մրցույթ 2025․
 excerpt: "2025 թվականի դիպուկահարների համազգային մրցույթի պատվավոր տեղերում ֆեդերացիայի անդամներն էին։ Երկրորդ տեղում՝ Արմեն Բաբայանը։"
 date: 2025-10-28
 tags: ["match-report", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2025-10-28-national-sniper-competition.jpg"
 coverAlt: "Արմեն Բաբայանը Victrix հրացանի հետևում՝ դիրքային փուլի ընթացքում"
 gallery:

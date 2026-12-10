@@ -1,8 +1,8 @@
 ---
 name: "Sevak Sevanyan"
 slug: "sevak-sevanyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/sevak-sevanyan.jpg"
-photoAlt: "Sevak Sevanyan, ARMPRF-ի հրաձիգ, դիմանկար"
+photoAlt: "Sevak Sevanyan, ArmPRF-ի հրաձիգ, դիմանկար"
 memberSince: 2024
 ---

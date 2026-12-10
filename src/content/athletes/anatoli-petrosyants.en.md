@@ -1,8 +1,8 @@
 ---
 name: "Anatoli Petrosyants"
 slug: "anatoli-petrosyants"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/anatoli-petrosyants.jpg"
-photoAlt: "Anatoli Petrosyants, ARMPRF shooter, portrait"
+photoAlt: "Anatoli Petrosyants, ArmPRF shooter, portrait"
 memberSince: 2024
 ---

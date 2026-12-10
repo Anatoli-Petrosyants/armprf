@@ -47,7 +47,7 @@ const posts = defineCollection({
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
     tags: z.array(z.enum(TAGS)).min(1),
-    author: z.string().default('ARMPRF'),
+    author: z.string().default('ArmPRF'),
     cover: imagePath.optional(),
     coverAlt: altText.optional(),
     gallery: z.array(galleryItem).default([]),

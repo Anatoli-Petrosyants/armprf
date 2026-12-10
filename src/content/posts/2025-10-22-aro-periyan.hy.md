@@ -3,7 +3,7 @@ title: "Ծանոթացեք մեր չեմպիոնի հետ․ Արա Փերյան
 excerpt: "Յոթ ամիս առաջ գնեց իր առաջին զենքը, այսօր չեմպիոն է։ Երեք օրում 500 փամփուշտ մրցույթից առաջ։"
 date: 2025-10-22
 tags: ["match-report", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2025-10-22-aro-periyan.jpg"
 coverAlt: "Արա Փերյանը հրաձգարանում՝ Victrix Venus հրացանը ուսին"
 gallery:

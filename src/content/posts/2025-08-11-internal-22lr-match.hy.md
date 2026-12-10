@@ -3,14 +3,14 @@ title: "Ներքին մրցույթ .22LR զենքերի համար"
 excerpt: "Ֆեդերացիայի հերթական ներքին մրցույթը .22LR տրամաչափի զենքերով։ Մրցաշարը միավորեց թե՛ փորձառու հրաձիգներին, թե՛ նորեկներին։"
 date: 2025-08-11
 tags: ["rimfire", "match-report", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2025-08-11-internal-22lr-match.jpg"
 coverAlt: "Հրաձիգը կրակում է .22LR հրացանով փայտե սեղանից՝ երկոտանիով"
 gallery:
   - src: "/img/rimfire/matches/2025-08-09_rimfire-matches_internal-22lr_01.jpg"
     alt: "Հրաձիգը կրակում է .22LR հրացանով փայտե արգելապատնեշից"
   - src: "/img/rimfire/matches/2025-08-09_rimfire-matches_internal-22lr_02.jpg"
-    alt: "ARMPRF-ի մարզաշապիկով հրաձիգը .22LR հրացանով հենարանից"
+    alt: "ArmPRF-ի մարզաշապիկով հրաձիգը .22LR հրացանով հենարանից"
   - src: "/img/rimfire/matches/2025-08-09_rimfire-matches_internal-22lr_03.jpg"
     alt: "Հրաձիգը դիրք է գրավում .22LR հրացանով, ֆոնին՝ բլուրները"
   - src: "/img/rimfire/matches/2025-08-09_rimfire-matches_internal-22lr_04.jpg"

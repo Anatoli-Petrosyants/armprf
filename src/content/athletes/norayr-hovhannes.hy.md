@@ -1,8 +1,8 @@
 ---
 name: "Norayr Hovhannes"
 slug: "norayr-hovhannes"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/norayr-hovhannes.jpg"
-photoAlt: "Norayr Hovhannes, ARMPRF-ի հրաձիգ, դիմանկար"
+photoAlt: "Norayr Hovhannes, ArmPRF-ի հրաձիգ, դիմանկար"
 memberSince: 2024
 ---

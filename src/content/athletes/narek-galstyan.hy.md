@@ -1,8 +1,8 @@
 ---
 name: "Narek Galstyan"
 slug: "narek-galstyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/narek-galstyan.jpg"
-photoAlt: "Narek Galstyan, ARMPRF-ի հրաձիգ, դիմանկար"
+photoAlt: "Narek Galstyan, ArmPRF-ի հրաձիգ, դիմանկար"
 memberSince: 2024
 ---

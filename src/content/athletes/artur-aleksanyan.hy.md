@@ -1,8 +1,8 @@
 ---
 name: "Artur Aleksanyan"
 slug: "artur-aleksanyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/artur-aleksanyan.jpg"
-photoAlt: "Artur Aleksanyan, ARMPRF-ի հրաձիգ, դիմանկար"
+photoAlt: "Artur Aleksanyan, ArmPRF-ի հրաձիգ, դիմանկար"
 memberSince: 2024
 ---

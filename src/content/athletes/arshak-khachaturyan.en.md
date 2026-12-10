@@ -1,8 +1,8 @@
 ---
 name: "Arshak Khachaturyan"
 slug: "arshak-khachaturyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/arshak-khachaturyan.jpg"
-photoAlt: "Arshak Khachaturyan, ARMPRF shooter, portrait"
+photoAlt: "Arshak Khachaturyan, ArmPRF shooter, portrait"
 memberSince: 2024
 ---

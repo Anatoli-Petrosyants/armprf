@@ -1,8 +1,8 @@
 ---
 name: "Mishel Davudyan"
 slug: "mishel-davudyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/mishel-davudyan.jpg"
-photoAlt: "Mishel Davudyan, ARMPRF-ի հրաձիգ, դիմանկար"
+photoAlt: "Mishel Davudyan, ArmPRF-ի հրաձիգ, դիմանկար"
 memberSince: 2024
 ---

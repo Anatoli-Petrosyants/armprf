@@ -10,7 +10,7 @@ export const getStaticPaths = localePaths;
 const { lang } = Astro.props as { lang: Lang };
 const t = useTranslations(lang);
 
-const subject = encodeURIComponent(lang === 'hy' ? 'Հարցում ARMPRF-ին' : 'Enquiry for ARMPRF');
+const subject = encodeURIComponent(lang === 'hy' ? 'Հարցում ArmPRF-ին' : 'Enquiry for ArmPRF');
 const mailto = `mailto:${site.contact.email}?subject=${subject}`;
 ---
 
@@ -19,8 +19,8 @@ const mailto = `mailto:${site.contact.email}?subject=${subject}`;
   neutral="/contact"
   title={t('contact.title')}
   description={lang === 'hy'
-    ? 'Կապ ARMPRF-ի հետ՝ էլ. փոստ, հեռախոս, սոցիալական ցանցեր և հրաձգարանի գտնվելու վայրը։'
-    : 'Get in touch with ARMPRF: email, phone, social channels and where we shoot.'}
+    ? 'Կապ ArmPRF-ի հետ՝ էլ. փոստ, հեռախոս, սոցիալական ցանցեր և հրաձգարանի գտնվելու վայրը։'
+    : 'Get in touch with ArmPRF: email, phone, social channels and where we shoot.'}
   jsonLd={[breadcrumbLd([{ name: t('contact.title'), url: localizePath('/contact', lang) }])]}
 >
   <PageHeader lang={lang} title={t('contact.title')} crumbs={[{ name: t('contact.title'), path: '/contact' }]} />

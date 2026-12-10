@@ -1,8 +1,8 @@
 ---
 name: "Narek Galstyan"
 slug: "narek-galstyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/narek-galstyan.jpg"
-photoAlt: "Narek Galstyan, ARMPRF shooter, portrait"
+photoAlt: "Narek Galstyan, ArmPRF shooter, portrait"
 memberSince: 2024
 ---

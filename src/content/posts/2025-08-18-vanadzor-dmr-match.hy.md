@@ -3,7 +3,7 @@ title: "DMR մրցույթ Վանաձորում․ ինքնալիցքավորվ�
 excerpt: "Ֆեդերացիայի մրցույթը СВД-ի և նմանատիպ ինքնալիցքավորվող հրացանների համար՝ «Ազատազէն»-ի Վանաձորի հրաձգարանում։ Մասնակցեցին թե՛ փորձառուները, թե՛ նորեկները։"
 date: 2025-08-18
 tags: ["match-report", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2025-08-18-vanadzor-dmr-match.jpg"
 coverAlt: "Հրաձիգը կրակում է СВД-ով տակառային հենարանից, պարկուճը օդում"
 gallery:
@@ -18,7 +18,7 @@ gallery:
   - src: "/img/match/timers-and-scoring/2025-08-16_match-timers-and-scoring_vanadzor-dmr_01.jpg"
     alt: "Մրցավարը ժամաչափով հրաձիգի կողքին փուլի ընթացքում"
   - src: "/img/match/stage-firing/2025-08-16_match-stage-firing_vanadzor-dmr_05.jpg"
-    alt: "ARMPRF-ի մարզաշապիկով հրաձիգը լանջին՝ դիրք գրավելիս"
+    alt: "ArmPRF-ի մարզաշապիկով հրաձիգը լանջին՝ դիրք գրավելիս"
   - src: "/img/match/timers-and-scoring/2025-08-16_match-timers-and-scoring_vanadzor-dmr_02.jpg"
     alt: "Մրցավարը դիտողական դիտակի հետևում՝ խոցումները գրանցելիս"
   - src: "/img/match/stage-firing/2025-08-16_match-stage-firing_vanadzor-dmr_06.jpg"

@@ -1,8 +1,8 @@
 ---
 name: "Սեվան Իրիցյան"
 slug: "sevan-iritsyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/sevan-iritsyan.jpg"
-photoAlt: "Սեվան Իրիցյան, ARMPRF-ի հրաձիգ, դիմանկար"
+photoAlt: "Սեվան Իրիցյան, ArmPRF-ի հրաձիգ, դիմանկար"
 memberSince: 2024
 ---

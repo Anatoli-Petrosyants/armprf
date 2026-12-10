@@ -1,8 +1,8 @@
 ---
 name: "Gor Ispiryan"
 slug: "gor-ispiryan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/gor-ispiryan.jpg"
-photoAlt: "Gor Ispiryan, ARMPRF shooter, portrait"
+photoAlt: "Gor Ispiryan, ArmPRF shooter, portrait"
 memberSince: 2024
 ---

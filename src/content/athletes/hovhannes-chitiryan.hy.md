@@ -1,8 +1,8 @@
 ---
 name: "Հովհաննես Չիթիրյան"
 slug: "hovhannes-chitiryan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/hovhannes-chitiryan.jpg"
-photoAlt: "Հովհաննես Չիթիրյան, ARMPRF-ի հրաձիգ, դիմանկար"
+photoAlt: "Հովհաննես Չիթիրյան, ArmPRF-ի հրաձիգ, դիմանկար"
 memberSince: 2026
 ---

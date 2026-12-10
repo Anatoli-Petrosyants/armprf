@@ -3,14 +3,14 @@ title: "Internal match for .22LR rifles"
 excerpt: "The federation's latest internal match, shot with .22LR rifles. It brought experienced shooters and newcomers together."
 date: 2025-08-11
 tags: ["rimfire", "match-report", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2025-08-11-internal-22lr-match.jpg"
 coverAlt: "A shooter firing a .22LR rifle off a wooden table on a bipod"
 gallery:
   - src: "/img/rimfire/matches/2025-08-09_rimfire-matches_internal-22lr_01.jpg"
     alt: "A shooter firing a .22LR rifle off a wooden barricade"
   - src: "/img/rimfire/matches/2025-08-09_rimfire-matches_internal-22lr_02.jpg"
-    alt: "A shooter in an ARMPRF shirt behind a .22LR rifle on a rest"
+    alt: "A shooter in an ArmPRF shirt behind a .22LR rifle on a rest"
   - src: "/img/rimfire/matches/2025-08-09_rimfire-matches_internal-22lr_03.jpg"
     alt: "A shooter settling in behind a .22LR rifle with hills beyond"
   - src: "/img/rimfire/matches/2025-08-09_rimfire-matches_internal-22lr_04.jpg"

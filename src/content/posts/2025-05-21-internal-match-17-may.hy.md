@@ -3,9 +3,9 @@ title: "Ֆեդերացիայի ներքին մրցումը՝ մայիսի 17-ի�
 excerpt: "Ընկերական մթնոլորտ, հովանավորների մրցանակներ և հյուրեր Վրաստանի ճշգրիտ հրաձգության ֆեդերացիայից։"
 date: 2025-05-21
 tags: ["match-report", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2025-05-21-internal-match-17-may.jpg"
-coverAlt: "Մրցումի առաջին երեքը մեդալներով՝ ARMPRF-ի դրոշների առջև"
+coverAlt: "Մրցումի առաջին երեքը մեդալներով՝ ArmPRF-ի դրոշների առջև"
 gallery:
   - src: "/img/community/group-photos/2025-05-17_community-group-photos_internal-match_01.jpg"
     alt: "Մրցումի բոլոր մասնակիցները ընդհանուր լուսանկարում"
@@ -28,7 +28,7 @@ gallery:
   - src: "/img/match/gear-line/2025-05-17_match-gear-line_internal-match_03.jpg"
     alt: "Մասնակցուհին հրացանը ձեռքին՝ փուլից առաջ"
   - src: "/img/match/timers-and-scoring/2025-05-17_match-timers-and-scoring_internal-match_01.jpg"
-    alt: "Գլխավոր մրցավարը ARMPRF-ի դրոշի կողքին"
+    alt: "Գլխավոր մրցավարը ArmPRF-ի դրոշի կողքին"
   - src: "/img/match/timers-and-scoring/2025-05-17_match-timers-and-scoring_internal-match_02.jpg"
     alt: "Մրցավարը միավորների թերթիկով փուլի ընթացքում"
   - src: "/img/match/timers-and-scoring/2025-05-17_match-timers-and-scoring_internal-match_03.jpg"

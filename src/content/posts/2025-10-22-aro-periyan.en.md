@@ -3,7 +3,7 @@ title: "Meet our champion, Ara Peryan"
 excerpt: "He bought his first rifle seven months ago and is now the champion. Five hundred rounds in three days before the match."
 date: 2025-10-22
 tags: ["match-report", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2025-10-22-aro-periyan.jpg"
 coverAlt: "Ara Peryan at the range with a Victrix Venus rifle over his shoulder"
 gallery:

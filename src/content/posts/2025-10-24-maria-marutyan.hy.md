@@ -3,7 +3,7 @@ title: "Մարիա Մարությանը՝ 2025-ի համազգային մրցո�
 excerpt: "Երեք տարի հրաձգություն, «Ազատազէն»-ի վեցամսյա դասընթաց և Sabatti ST-18։ Մարիայի խորհուրդը մեկն է․ մշտապես մարզվել։"
 date: 2025-10-24
 tags: ["match-report", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2025-10-24-maria-marutyan.jpg"
 coverAlt: "Մարիա Մարությանը կրակում է Sabatti ST-18 հրացանով՝ փայտե հենարանից"
 gallery:

@@ -1,9 +1,9 @@
 ---
-title: "ARMPRF joins the International Precision Rifle Federation"
+title: "ArmPRF joins the International Precision Rifle Federation"
 excerpt: "The Armenian Precision Rifle Federation has been admitted to the IPRF. This is a victory for all of us."
 date: 2024-11-13
 tags: ["announcement", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2024-11-13-iprf-membership.jpg"
 coverAlt: "The letter confirming IPRF membership, carrying the international federation's mark"
 gallery:

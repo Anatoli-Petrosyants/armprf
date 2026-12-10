@@ -1,8 +1,8 @@
 ---
 name: "Arsen Durinyan"
 slug: "arsen-durinyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/arsen-durinyan.jpg"
-photoAlt: "Arsen Durinyan, ARMPRF-ի հրաձիգ, դիմանկար"
+photoAlt: "Arsen Durinyan, ArmPRF-ի հրաձիգ, դիմանկար"
 memberSince: 2024
 ---

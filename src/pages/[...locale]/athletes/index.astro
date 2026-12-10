@@ -21,8 +21,8 @@ const totalPages = Math.max(1, Math.ceil(athletes.length / PER_PAGE));
   neutral="/athletes"
   title={t('athletes.title')}
   description={lang === 'hy'
-    ? 'ARMPRF-ի մարզիկները՝ լուսանկար, անուն, քաղաք և ֆեդերացիայում անդամակցության տարին։'
-    : 'The ARMPRF roster: photograph, name, city and the year each shooter joined.'}
+    ? 'ArmPRF-ի մարզիկները՝ լուսանկար, անուն, քաղաք և ֆեդերացիայում անդամակցության տարին։'
+    : 'The ArmPRF roster: photograph, name, city and the year each shooter joined.'}
   jsonLd={[breadcrumbLd([{ name: t('athletes.title'), url: localizePath('/athletes', lang) }])]}
 >
   <PageHeader

@@ -1,8 +1,8 @@
 ---
 name: "Norayr Hovhannes"
 slug: "norayr-hovhannes"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/norayr-hovhannes.jpg"
-photoAlt: "Norayr Hovhannes, ARMPRF shooter, portrait"
+photoAlt: "Norayr Hovhannes, ArmPRF shooter, portrait"
 memberSince: 2024
 ---

@@ -1,6 +1,6 @@
 ---
 name: "Կարեն Համբարձումյան"
 slug: "karen-hambardzumyan"
-club: "ARMPRF"
+club: "ArmPRF"
 memberSince: 2026
 ---

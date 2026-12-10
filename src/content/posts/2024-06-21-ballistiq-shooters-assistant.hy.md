@@ -3,7 +3,7 @@ title: "BALLISTiQ․ հայկական բալիստիկ հաշվիչ iOS-ի հա�
 excerpt: "Ռուս-ուկրաինական պատերազմի ժամանակ փակվեց Strelok Pro-ն։ Արցախյան պատերազմի մասնակից Արմենն իր ընկերների հետ ստեղծել է դրա հայկական տարբերակը։"
 date: 2024-06-21
 tags: ["gear", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2024-06-21-ballistiq-shooters-assistant.jpg"
 coverAlt: "BALLISTiQ — Shooter's Assistant հավելվածի պատկերանշանը"
 ---

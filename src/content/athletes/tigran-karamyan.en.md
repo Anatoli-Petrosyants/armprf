@@ -1,8 +1,8 @@
 ---
 name: "Tigran Karamyan"
 slug: "tigran-karamyan"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/tigran-karamyan.jpg"
-photoAlt: "Tigran Karamyan, ARMPRF shooter, portrait"
+photoAlt: "Tigran Karamyan, ArmPRF shooter, portrait"
 memberSince: 2026
 ---

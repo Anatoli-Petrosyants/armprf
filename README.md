@@ -1,6 +1,6 @@
 # armprf.com
 
-Static website for the **Armenian Precision Rifle Federation (ARMPRF)**. Built with Astro,
+Static website for the **Armenian Precision Rifle Federation (ArmPRF)**. Built with Astro,
 deployed to GitHub Pages on the custom domain `armprf.com`.
 
 No backend, no CMS, no database. Every word, number and photo on the site comes from a file
@@ -29,7 +29,7 @@ Node 24 (see `.nvmrc`).
 | Content | Astro content collections with Zod schemas | Bad content fails the build instead of reaching the site. |
 | Images | `astro:assets` + sharp | AVIF and WebP variants generated at build, per layout. |
 | Fonts | Archivo + Noto Sans Armenian, self-hosted `woff2` | No request leaves the origin. Archivo has no Armenian glyphs, so Noto covers `U+0530–058F`. |
-| Logo | Federation wordmark inlined from SVG | The white lettering follows `currentColor`, so one file serves both themes; the ARMPRF monogram keeps its red, blue and orange. |
+| Logo | Federation wordmark inlined from SVG | The white lettering follows `currentColor`, so one file serves both themes; the ArmPRF monogram keeps its red, blue and orange. |
 | Interactivity | Vanilla TypeScript in `<script>` islands | Leaderboard sorting, lightbox, theme and menu. No UI framework. |
 | Social cards | satori → SVG → sharp → PNG, at build time | One card per post and challenge. |
 

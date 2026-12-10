@@ -1,8 +1,8 @@
 ---
 name: "Arbi Davudi"
 slug: "arbi-davudi"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/arbi-davudi.jpg"
-photoAlt: "Arbi Davudi, ARMPRF shooter, portrait"
+photoAlt: "Arbi Davudi, ArmPRF shooter, portrait"
 memberSince: 2024
 ---

@@ -1,8 +1,8 @@
 ---
 name: "Անատոլի Պետրոսյանց"
 slug: "anatoli-petrosyants"
-club: "ARMPRF"
+club: "ArmPRF"
 photo: "/img/brand/portraits/anatoli-petrosyants.jpg"
-photoAlt: "Անատոլի Պետրոսյանց, ARMPRF-ի հրաձիգ, դիմանկար"
+photoAlt: "Անատոլի Պետրոսյանց, ArmPRF-ի հրաձիգ, դիմանկար"
 memberSince: 2024
 ---

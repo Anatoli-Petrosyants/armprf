@@ -3,9 +3,9 @@ title: "Federation internal match, 17 May"
 excerpt: "A friendly atmosphere, prizes from the sponsors, and guests from the Georgian precision rifle federation."
 date: 2025-05-21
 tags: ["match-report", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2025-05-21-internal-match-17-may.jpg"
-coverAlt: "The top three with their medals in front of the ARMPRF banners"
+coverAlt: "The top three with their medals in front of the ArmPRF banners"
 gallery:
   - src: "/img/community/group-photos/2025-05-17_community-group-photos_internal-match_01.jpg"
     alt: "The whole field gathered for the group photograph"
@@ -28,7 +28,7 @@ gallery:
   - src: "/img/match/gear-line/2025-05-17_match-gear-line_internal-match_03.jpg"
     alt: "A competitor holding her rifle before a stage"
   - src: "/img/match/timers-and-scoring/2025-05-17_match-timers-and-scoring_internal-match_01.jpg"
-    alt: "The match director beside the ARMPRF banner"
+    alt: "The match director beside the ArmPRF banner"
   - src: "/img/match/timers-and-scoring/2025-05-17_match-timers-and-scoring_internal-match_02.jpg"
     alt: "A range officer with the score sheet during a stage"
   - src: "/img/match/timers-and-scoring/2025-05-17_match-timers-and-scoring_internal-match_03.jpg"

@@ -108,7 +108,7 @@ export async function renderOg({ eyebrow, title, meta }: OgInput): Promise<Buffe
         trimmed,
       ),
       el('div', { display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', position: 'relative' }, [
-        el('div', { display: 'flex', fontSize: 26, letterSpacing: 6, color: INK }, 'ARMPRF'),
+        el('div', { display: 'flex', fontSize: 26, letterSpacing: 6, color: INK }, 'ArmPRF'),
         el('div', { display: 'flex', fontSize: 22, color: MUTED }, meta ?? 'armprf.com'),
       ]),
     ],

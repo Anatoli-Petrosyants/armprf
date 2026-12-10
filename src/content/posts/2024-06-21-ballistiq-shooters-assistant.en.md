@@ -3,7 +3,7 @@ title: "BALLISTiQ: an Armenian ballistic calculator for iOS"
 excerpt: "Strelok Pro went away during the Russia–Ukraine war. Armen, who fought in the Artsakh war, has built an Armenian one together with his friends."
 date: 2024-06-21
 tags: ["gear", "community"]
-author: "ARMPRF"
+author: "ArmPRF"
 cover: "/img/posts/2024-06-21-ballistiq-shooters-assistant.jpg"
 coverAlt: "The BALLISTiQ — Shooter's Assistant app icon"
 ---

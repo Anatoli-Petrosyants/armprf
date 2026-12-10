@@ -1,6 +1,6 @@
 ---
 name: "Արա Փերյան"
 slug: "ara-peryan"
-club: "ARMPRF"
+club: "ArmPRF"
 memberSince: 2025
 ---
